@@ -1,8 +1,6 @@
 # References and further reading
 
-Archival accessioning best practices. (n.d.). Pre-custodial considerations.\
-[https://accessioning.gitbook.io/archival-accessioning-best-practices/methods-and-practices](https://accessioning.gitbook.io/archival-accessioning-best-practices/methods-and-practices/pre-custodial-considerations)\
-[/pre-custodial-considerations](https://accessioning.gitbook.io/archival-accessioning-best-practices/methods-and-practices/pre-custodial-considerations)
+Archival accessioning best practices. (n.d.). Pre-custodial considerations. [https://accessioning.gitbook.io/archival-accessioning-best-practices/methods-and-practices/pre-custodial-considerations](https://accessioning.gitbook.io/archival-accessioning-best-practices/methods-and-practices/pre-custodial-considerations)
 
 Archives Association of British Columbia. (n.d.). Acquisition, appraisal and accessioning. [https://aabc.ca/Acquisition-Appraisal-and-Accessioning](https://aabc.ca/Acquisition-Appraisal-and-Accessioning)
 
