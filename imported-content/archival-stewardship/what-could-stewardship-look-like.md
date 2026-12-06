@@ -1,7 +1,5 @@
 # What could stewardship look like?
 
-## What could stewardship look like?
-
 Stewardship is defined here as the ongoing care of archival materials and the relationships, responsibilities, and knowledge associated with them. The following options are intended to help organizations consider different possibilities for the continued care of their collections, but are not prescriptive. More than one pathway may be relevant to an organization, and different fonds / collections / groups of records may require different considerations.
 
 | Option                                    | What might this look like?                                                                        | Questions to consider                                                                                    |
