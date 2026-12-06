@@ -4,16 +4,14 @@ description: >-
   to review the whole toolkit.
 ---
 
-# Start here: What first needs attention?
-
-## What first needs attention?
+# What first needs attention?
 
 Engage with items that are relevant, noting that the whole checklist may not be relevant to your community / organization / archive.
 
 ### Immediate risks and responsibilities
 
 * [ ] Identify any deadlines related to vacating a space, ending contracts, losing staff access or shutting down a system / account.
-* [ ] If collections are in immediate physical danger, seek emergency conservation support (such as BC HERN, see [Potential resources](start-here-what-first-needs-attention.md#2-potential-resources)).
+* [ ] If collections are in immediate physical danger, seek emergency conservation support (such as BC HERN, see [Potential resources](what-first-needs-attention.md#2-potential-resources)).
 * [ ] Identify where physical and digital materials are located, including off-site (e.g. archival materials on loan for research, access, or digitization) and personal-device holdings that belong to the organization.
 * [ ] Identify the authorized decision-makers and community members who should be consulted before decisions are made about where archival materials are stored, how they are accessed, or whether they are transferred or deaccessioned.
 * [ ] Identify relevant community stakeholders and share timely information about significant organizational changes or closure that could affect relationships and community memory.

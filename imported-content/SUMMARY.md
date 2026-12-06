@@ -7,7 +7,8 @@
 
 ## Start here
 
-* [Start here: What first needs attention?](start-here/start-here-what-first-needs-attention.md)
+* [Next steps](start-here/next-steps.md)
+* [What first needs attention?](start-here/what-first-needs-attention.md)
 
 ## Archival stewardship
 
