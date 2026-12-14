@@ -20,4 +20,5 @@
 
 * [Sustaining collections and cultural heritage](resources/sustaining-collections-and-cultural-heritage.md)
 * [Sustaining cultural spaces](resources/sustaining-cultural-spaces.md)
+* [Packing and transporting collections](resources/packing-and-transporting-collections.md)
 * [References and further reading](resources/references-and-further-reading.md)
